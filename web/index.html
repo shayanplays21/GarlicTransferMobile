@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#10130f"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="GarlicTransfer Mobile — manage PS5 save exports on your phone.">
-<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/icon-192.png"><link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icons/icon.svg"><link rel="stylesheet" href="./style.css">
 <title>GarlicTransfer Mobile</title>
 </head>
 <body>
@@ -12,24 +12,9 @@
 <main>
 <section class="hero"><div class="eyebrow">PS5 SAVE TOOLKIT</div><h1>Your saves.<br><em>Your control.</em></h1><p>Keep your exported saves organized on your phone. Import, inspect, export and share files without sending them to a server.</p><div class="status"><span class="dot"></span><span id="storageStatus">Private local library · stored on this device</span></div></section>
 <nav class="tabs" aria-label="Sections"><button class="tab active" data-tab="library">Library <b id="saveCount">0</b></button><button class="tab" data-tab="transfer">Transfer guide</button><button class="tab" data-tab="about">About</button></nav>
-<section id="library" class="panel active">
-<div class="section-head"><div><div class="eyebrow">YOUR COLLECTION</div><h2>Save library</h2></div><label class="primary file-button">＋ Import saves<input id="fileInput" type="file" multiple></label></div>
-<div id="dropzone" class="dropzone"><div class="drop-icon">↥</div><strong>Drop save files here</strong><span>or use Import saves · files stay on your device</span></div>
-<div id="emptyState" class="empty"><div class="empty-symbol">▤</div><h3>No saves yet</h3><p>Import save archives or exported files to build your local library.</p></div>
-<div id="saveList" class="save-list"></div>
-</section>
-<section id="transfer" class="panel">
-<div class="eyebrow">CONSOLE CONNECTION</div><h2>Transfer guide</h2>
-<div class="notice"><strong>Important platform limitation</strong><p>This website is a companion library, not a direct PS5 network client. iOS Safari does not provide the raw TCP/UDP sockets required by the PS5 Data Transfer protocol.</p></div>
-<div class="steps"><article><span>01</span><div><h3>Android</h3><p>Use the native GarlicTransfer Android app for console discovery and transfer. Phone and PS5 must be on the same local network.</p><a href="https://github.com/earthonion/GarlicTransfer/tree/main/android">Android source and build instructions ↗</a></div></article><article><span>02</span><div><h3>iPhone / iPad</h3><p>Use this PWA to store, organize, import, export and share save files. A separate native/local relay would be required for direct console transfers.</p></div></article><article><span>03</span><div><h3>Keep a backup</h3><p>Export important saves to Files or another trusted backup location before modifying them.</p></div></article></div>
-</section>
-<section id="about" class="panel">
-<div class="eyebrow">PROJECT DETAILS</div><h2>Built for mobile</h2><p class="muted">GarlicTransfer Mobile is an independent companion project based on the open-source GarlicTransfer Android implementation.</p>
-<div class="info-grid"><div><span>Platform</span><strong>iOS Safari · Android Chrome</strong></div><div><span>Storage</span><strong>On-device browser storage</strong></div><div><span>Network</span><strong>No cloud upload</strong></div><div><span>PS5 firmware 14.23</span><strong class="warning">Not yet verified</strong></div></div>
-<p class="muted small">This project is not affiliated with Sony. Save compatibility and transfer success depend on the console firmware, account data and upstream GarlicTransfer requirements.</p><a href="https://github.com/shayanplays21/GarlicTransferMobile">View project on GitHub ↗</a>
-</section>
+<section id="library" class="panel active"><div class="section-head"><div><div class="eyebrow">YOUR COLLECTION</div><h2>Save library</h2></div><label class="primary file-button">＋ Import saves<input id="fileInput" type="file" multiple></label></div><div id="dropzone" class="dropzone"><div class="drop-icon">↥</div><strong>Drop save files here</strong><span>or use Import saves · files stay on your device</span></div><div id="emptyState" class="empty"><div class="empty-symbol">▤</div><h3>No saves yet</h3><p>Import save archives or exported files to build your local library.</p></div><div id="saveList" class="save-list"></div></section>
+<section id="transfer" class="panel"><div class="eyebrow">CONSOLE CONNECTION</div><h2>Transfer guide</h2><div class="notice"><strong>Important platform limitation</strong><p>This website is a companion library, not a direct PS5 network client. iOS Safari does not provide the raw TCP/UDP sockets required by the PS5 Data Transfer protocol.</p></div><div class="steps"><article><span>01</span><div><h3>Android</h3><p>Use the native GarlicTransfer Android app for console discovery and transfer. Phone and PS5 must be on the same local network.</p><a href="https://github.com/earthonion/GarlicTransfer/tree/main/android">Android source and build instructions ↗</a></div></article><article><span>02</span><div><h3>iPhone / iPad</h3><p>Use this PWA to store, organize, import, export and share save files. A separate native/local relay would be required for direct console transfers.</p></div></article><article><span>03</span><div><h3>Keep a backup</h3><p>Export important saves to Files or another trusted backup location before modifying them.</p></div></article></div></section>
+<section id="about" class="panel"><div class="eyebrow">PROJECT DETAILS</div><h2>Built for mobile</h2><p class="muted">GarlicTransfer Mobile is an independent companion project based on the open-source GarlicTransfer Android implementation.</p><div class="info-grid"><div><span>Platform</span><strong>iOS Safari · Android Chrome</strong></div><div><span>Storage</span><strong>On-device browser storage</strong></div><div><span>Network</span><strong>No cloud upload</strong></div><div><span>PS5 firmware 14.23</span><strong class="warning">Not yet verified</strong></div></div><p class="muted small">This project is not affiliated with Sony. Save compatibility and transfer success depend on the console firmware, account data and upstream GarlicTransfer requirements.</p><a href="https://github.com/shayanplays21/GarlicTransferMobile">View project on GitHub ↗</a></section>
 <footer>GARLICTRANSFER MOBILE <span>·</span> YOUR FILES STAY YOURS</footer>
-</main>
-<div id="toast" role="status" aria-live="polite"></div>
-<script src="./app.js"></script>
+</main><div id="toast" role="status" aria-live="polite"></div><script src="./app.js"></script>
 </body></html>
